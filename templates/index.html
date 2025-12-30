@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>AI Media Detector</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+
+<div class="container">
+
+    <div class="header">
+        <h1>AI Media Detector</h1>
+        <p>Upload an image to detect AI-generated or real media</p>
+    </div>
+
+    <div class="card">
+        <div class="left">
+            <h3>Upload Image</h3>
+
+            <form action="/predict" method="post" enctype="multipart/form-data">
+                <div class="upload-box">
+                    <p>Select an image file</p>
+                    <input type="file" name="file" required>
+                </div>
+                <button type="submit">Detect Image</button>
+            </form>
+        </div>
+
+        <div class="right">
+            <div class="circle">
+                0%
+            </div>
+        </div>
+    </div>
+
+</div>
+
+</body>
+</html>

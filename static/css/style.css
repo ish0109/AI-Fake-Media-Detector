@@ -1,0 +1,99 @@
+* {
+    box-sizing: border-box;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    background: linear-gradient(135deg, #0b1c3d, #0f2a5f);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #f8fafc;
+}
+
+.container {
+    width: 90%;
+    max-width: 1000px;
+}
+
+.header {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.header h1 {
+    font-size: 36px;
+    margin-bottom: 8px;
+}
+
+.header p {
+    color: #cbd5f5;
+    font-size: 15px;
+}
+
+.card {
+    background: white;
+    border-radius: 16px;
+    display: grid;
+    grid-template-columns: 1.2fr 0.8fr;
+    overflow: hidden;
+    box-shadow: 0 30px 60px rgba(0,0,0,0.3);
+}
+
+.left {
+    padding: 30px;
+    color: #1e293b;
+}
+
+.left h3 {
+    margin-bottom: 10px;
+}
+
+.upload-box {
+    border: 2px dashed #c7d2fe;
+    padding: 40px;
+    border-radius: 12px;
+    text-align: center;
+    margin: 20px 0;
+}
+
+.upload-box input {
+    margin-top: 10px;
+}
+
+button {
+    background: #631dc5;
+    color: white;
+    border: none;
+    padding: 12px 24px;
+    border-radius: 10px;
+    font-size: 15px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #4f179d;
+}
+
+.right {
+    border-left: 1px solid #e5e7eb;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.circle {
+    width: 160px;
+    height: 160px;
+    border-radius: 50%;
+    border: 10px solid #e5e7eb;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 28px;
+    font-weight: bold;
+    color: #2563eb;
+}

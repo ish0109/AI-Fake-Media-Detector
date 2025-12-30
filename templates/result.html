@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Result</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+
+<div class="container">
+
+    <div class="header">
+        <h1>Detection Result</h1>
+        <p>AI-based image authenticity analysis</p>
+    </div>
+
+    <div class="card">
+        <div class="left">
+            <h3>Result</h3>
+            <p><strong>Status:</strong> {{ label }}</p>
+            <p><strong>Confidence:</strong> {{ confidence }}%</p>
+
+            <br>
+            <a href="/">
+                <button>Check Another Image</button>
+            </a>
+        </div>
+
+        <div class="right">
+            <div class="circle">
+                {{ confidence }}%
+            </div>
+        </div>
+    </div>
+
+</div>
+
+</body>
+</html>
